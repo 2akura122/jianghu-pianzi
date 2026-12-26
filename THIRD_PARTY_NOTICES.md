@@ -31,6 +31,42 @@
 
 作者与原作品状态以各来源页为准。比如《周易》的来源页标注了 **Public domain（作者逝世超过 100 年，作品在 1931 年 1 月 1 日前出版）**；同时 Wikisource 页面页脚另有站点文字许可。正因为“作品是公有领域”和“电子版的许可”不是同一件事，本项目按更谨慎的 EPUB 内嵌许可保留署名。
 
+## 节气表的第三方来源：sxtwl（BSD-3-Clause）
+
+`scripts/bazi.py` 中 1899–2100 年的十二节时刻表，是使用 [sxtwl](https://pypi.org/project/sxtwl/) 2.0.7（[yuangu/sxtwl_cpp](https://github.com/yuangu/sxtwl_cpp)）的输出换算整理得到的。项目运行时不需要安装 sxtwl，但其来源与 BSD 3-Clause 声明仍在此保留，感谢原作者元谷与贡献者。
+
+```text
+BSD 3-Clause License
+
+Copyright (c) 2017-2022, 元谷
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
 ## 已经采取的预防措施
 
 1. **原样保留**：5 个 EPUB 从包内直接复制，未删除或修改其中的 `about.xhtml`、`title.xhtml`、`content.opf`、许可链接、贡献者名单、维基媒体标识或其他原始内容。
@@ -41,6 +77,7 @@
 6. **保留网站标识**：没有删除 EPUB 中的 Wikisource 名称、图标或商标信息；它们仍属于原权利人。
 7. **撤下通道**：如果来源站、贡献者或权利人对收录有异议，请通过本仓库的 Issues 联系维护者；核实后可替换或移除对应 EPUB，并更新校验清单与版本记录。
 8. **改作须遵守原许可**：若以后要裁掉封面、重新排版或翻译 EPUB，应保留署名和许可链接、标记改动，并对原 EPUB 的改作部分遵守相同方式共享要求；不要把它包装成“无版权限制”。
+9. **节气表也署名**：四柱所用的节气时刻表保留 sxtwl 的 BSD 3-Clause 版权声明与许可全文，不把它的输出伪装成从零手算。
 
 ## 发布前自查
 

@@ -1,4 +1,4 @@
-# 发布到 GitHub：1.0.0 新手步骤
+# 发布到 GitHub：1.0.1 新手步骤
 
 本仓库已经发布在：<https://github.com/2akura122/jianghu-pianzi>。
 
@@ -32,7 +32,7 @@ https://github.com/2akura122/jianghu-pianzi
 
 ### 2. 选好要上传的文件夹
 
-1. 把 `jianghu-pianzi-1.0.0.zip` 解压到一个你找得到的位置，例如 `D:\GitHub\`。
+1. 把 `jianghu-pianzi-1.0.1.zip` 解压到一个你找得到的位置，例如 `D:\GitHub\`。
 2. 解压后应得到 `D:\GitHub\江湖骗子\`。打开它，应能直接看到 `SKILL.md`、`README.md`、`LICENSE`、`.gitignore`、`.github`、`古籍` 等文件或文件夹。
 3. 不要上传成 `江湖骗子\江湖骗子\SKILL.md` 这种多套一层的结构；应选中包含 `SKILL.md` 的那一层目录。
 
@@ -47,7 +47,7 @@ https://github.com/2akura122/jianghu-pianzi
    - Git ignore：选 **None**（压缩包已经自带 `.gitignore`）
    - License：选 **None**（压缩包已经自带 `LICENSE`）
 5. 点击 **Create repository**。
-6. 在下方的提交框中写一条提交说明，例如 `Release v1.0.0`，点击 **Commit to main**。
+6. 在下方的提交框中写一条提交说明，例如 `Release v1.0.1`，点击 **Commit to main**。
 
 ### 4. 发布到 GitHub
 
@@ -66,13 +66,13 @@ https://github.com/2akura122/jianghu-pianzi
 
 简介请用你自己的话写；本教程只告诉你在哪里填，不提供现成文案。
 
-### 6. 发布 1.0.0 Release 和压缩包
+### 6. 发布 1.0.1 Release 和压缩包
 
 1. 在仓库右侧找到 **Releases → Create a new release**。
-2. 在 **Choose a tag** 输入 `v1.0.0`，选择 **Create new tag on publish**。
-3. Release title 可以写：`江湖骗子 1.0.0 正式版`。
+2. 在 **Choose a tag** 输入 `v1.0.1`，选择 **Create new tag on publish**。
+3. Release title 可以写：`江湖骗子 1.0.1 正式版`。
 4. Describe this release 可以粘贴或链接仓库里的 `CHANGELOG.md`，也可以按你的想法来写。
-5. 在 **Attach binaries** 中上传 `jianghu-pianzi-1.0.0.zip`。
+5. 在 **Attach binaries** 中上传 `jianghu-pianzi-1.0.1.zip`。
 6. 点击 **Publish release**。
 
 发布完成后，这个压缩包就会出现在仓库 Releases 页面。
@@ -84,7 +84,7 @@ https://github.com/2akura122/jianghu-pianzi
 3. 点 **Create repository**。
 4. 在新仓库页面选择 **uploading an existing file**。
 5. 打开解压后的 `江湖骗子` 文件夹，选中里面的全部内容（不是外层文件夹），拖到上传区域。
-6. 等所有文件显示后，提交说明写 `Release v1.0.0`，点 **Commit changes**。
+6. 等所有文件显示后，提交说明写 `Release v1.0.1`，点 **Commit changes**。
 7. 检查 `.github`、`.gitignore`、`.gitattributes` 是否也上传了。网页上传有时会漏掉隐藏文件；如果 Actions 或忽略规则没有出现，补传对应文件，或改用 GitHub Desktop。
 8. 后续 About 简介、Release 和压缩包的填写方式与路线 A 第 5、6 步相同。
 
@@ -113,15 +113,15 @@ git init -b main
 git config user.name "你的名字或 GitHub 用户名"
 git config user.email "你的 GitHub 隐私邮箱"
 git add .
-git commit -m "Release v1.0.0"
+git commit -m "Release v1.0.1"
 gh repo create jianghu-pianzi --public --source=. --remote=origin --push
 ```
 
 发布压缩包：
 
 ```powershell
-gh release create v1.0.0 "D:\GitHub\jianghu-pianzi-1.0.0.zip" `
-  --title "江湖骗子 1.0.0 正式版" `
+gh release create v1.0.1 "D:\GitHub\jianghu-pianzi-1.0.1.zip" `
+  --title "江湖骗子 1.0.1 正式版" `
   --notes-file CHANGELOG.md
 ```
 
@@ -143,14 +143,14 @@ gh repo edit 2akura122/jianghu-pianzi --description "这里写你自己的项目
 - [ ] README 里能看到 `LICENSE`、`THIRD_PARTY_NOTICES.md`、`古籍`、`tests` 的链接或目录。
 - [ ] 仓库右侧 About 的 Description 已按项目所有者的想法填写。
 - [ ] 仓库 **Actions → Tests** 的最近一次运行是绿色对勾；若没有自动运行，进入 **Actions → Tests → Run workflow**。
-- [ ] **Releases** 里有 `v1.0.0`，并上传了 `jianghu-pianzi-1.0.0.zip`。
+- [ ] **Releases** 里有 `v1.0.1`，并上传了 `jianghu-pianzi-1.0.1.zip`。
 - [ ] 抽查 `古籍/周易.epub` 能下载打开；`THIRD_PARTY_NOTICES.md` 与 `古籍/SHA256SUMS.txt` 已存在。
 
 ## 常见问题
 
 ### 页面提示仓库名不合法
 
-确认填的是 `jianghu-pianzi`，不是带中文或空格的“江湖骗子 1.0.0”。
+确认填的是 `jianghu-pianzi`，不是带中文或空格的“江湖骗子 1.0.1”。
 
 ### GitHub Desktop 提示不是 Git 仓库
 

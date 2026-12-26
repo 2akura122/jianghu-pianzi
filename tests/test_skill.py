@@ -73,9 +73,9 @@ class SkillTests(unittest.TestCase):
         self.assertIn("\nname: jianghu-pianzi\n", frontmatter)
         self.assertIn("  displayName: 江湖骗子\n", frontmatter)
         self.assertIn("  personaName: 半仙\n", frontmatter)
-        self.assertIn('  version: "1.0.0"', frontmatter)
+        self.assertIn('  version: "1.0.1"', frontmatter)
         self.assertRegex("jianghu-pianzi", r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
-        self.assertIn("# 江湖骗子 · 半仙八字大师（1.0.0）", text)
+        self.assertIn("# 江湖骗子 · 半仙八字大师（1.0.1）", text)
         self.assertIn("请半仙帮小生看一看八字。", frontmatter)
         self.assertNotIn("请半仙帮我算一下八字", text)
 
@@ -134,7 +134,17 @@ class SkillTests(unittest.TestCase):
         self.assertEqual(seen, EXPECTED_BOOKS)
 
         notice = (ROOT / "THIRD_PARTY_NOTICES.md").read_text(encoding="utf-8")
-        for phrase in ["Creative Commons", "CC BY-SA 3.0", "GNU", "Wikisource", "公有领域", "SHA-256"]:
+        for phrase in [
+            "Creative Commons",
+            "CC BY-SA 3.0",
+            "GNU",
+            "Wikisource",
+            "公有领域",
+            "SHA-256",
+            "sxtwl",
+            "BSD 3-Clause",
+            "Copyright (c) 2017-2022, 元谷",
+        ]:
             self.assertIn(phrase, notice)
         self.assertNotIn("归属不明", notice)
 

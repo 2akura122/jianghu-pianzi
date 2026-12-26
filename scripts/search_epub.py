@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""在 Skill 内置的“古籍”文件夹中检索 EPUB 关键词片段（江湖骗子 1.0.0）。
+"""在 Skill 内置的“古籍”文件夹中检索 EPUB 关键词片段（江湖骗子 1.0.1）。
 
 只使用 Python 标准库，只读取本 Skill 自带的 EPUB；不访问桌面、用户自定义目录或网络，
 不修改原书，也不接收或保存用户出生信息。
@@ -477,7 +477,7 @@ def _missing_folder_message() -> str:
         [
             "未找到本 Skill 内置的“古籍”文件夹：",
             f"  {BOOKS_DIR}",
-            "请重新下载并完整解压“江湖骗子 1.0.0”，确认“江湖骗子/古籍/”及其中的 EPUB 均存在。",
+            "请重新下载并完整解压“江湖骗子 1.0.1”，确认“江湖骗子/古籍/”及其中的 EPUB 均存在。",
             "本 Skill 只读取自身目录内的 EPUB，不会读取桌面或其他目录。",
         ]
     )
@@ -620,7 +620,7 @@ def main(argv: list[str] | None = None) -> int:
     epubs.sort(key=lambda item: item.as_posix().casefold())
     if not epubs:
         print(f"内置古籍文件夹中没有 .epub 文件：{folder}", file=sys.stderr)
-        print("请重新下载完整的“江湖骗子 1.0.0”Skill 包；本 Skill 不会从桌面或其他目录补读。", file=sys.stderr)
+        print("请重新下载完整的“江湖骗子 1.0.1”Skill 包；本 Skill 不会从桌面或其他目录补读。", file=sys.stderr)
         return 2
 
     sections: list[Section] = []
