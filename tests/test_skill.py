@@ -49,7 +49,8 @@ class SkillTests(unittest.TestCase):
         )
 
     def test_project_files_and_frontmatter(self) -> None:
-        self.assertEqual(ROOT.name, "江湖骗子")
+        # 本地解压目录叫“江湖骗子”，GitHub Actions 的检出目录则是仓库名。
+        self.assertIn(ROOT.name, {"江湖骗子", "jianghu-pianzi"})
         for name in [
             "README.md",
             "LICENSE",
