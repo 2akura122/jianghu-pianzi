@@ -59,7 +59,7 @@
 - 首轮调用语定为：**“请半仙帮小生看一看八字。”**
 - 新增古籍来源与许可说明、SHA-256 校验、GitHub 发布教程。
 - 9 项标准库测试；GitHub Actions 跑 Python 3.10 / 3.11 / 3.12。
-- 正式包为 `江湖骗子-1.0.0.zip`。之前的 0.0.1、0.0.2 已写进 [CHANGELOG.md](CHANGELOG.md)，不留在门口碍事。
+- 正式包为 `jianghu-pianzi-1.0.0.zip`。之前的 0.0.1、0.0.2 已写进 [CHANGELOG.md](CHANGELOG.md)，不留在门口碍事。
 
 ## 项目结构
 
@@ -115,7 +115,7 @@ git clone https://github.com/2akura122/jianghu-pianzi.git
 mv jianghu-pianzi 江湖骗子
 ```
 
-Windows 上没有 `mv` 时，在资源管理器里把克隆下来的 `jianghu-pianzi` 文件夹重命名为 `江湖骗子` 即可。没有 Git 时，在 GitHub 仓库页选择 **Code → Download ZIP**，或直接下载 Release 里的 `江湖骗子-1.0.0.zip`。解压后若目录名带 `-main` 后缀，请改回 `江湖骗子`，确保 `SKILL.md` 和 `古籍` 文件夹都直接位于该目录下。
+Windows 上没有 `mv` 时，在资源管理器里把克隆下来的 `jianghu-pianzi` 文件夹重命名为 `江湖骗子` 即可。没有 Git 时，在 GitHub 仓库页选择 **Code → Download ZIP**，或直接下载 Release 里的 `jianghu-pianzi-1.0.0.zip`。解压后若目录名带 `-main` 后缀，请改回 `江湖骗子`，确保 `SKILL.md` 和 `古籍` 文件夹都直接位于该目录下。
 
 ### 想复刻一份到自己的 GitHub？
 
